@@ -1,0 +1,25 @@
+type Envios {
+    id_envio: Int!
+    id_cliente : Clientes!
+    id_estado: EstadoEnvio!
+    numeroGuia: String!
+    direccionEnvio: String!
+    fechaCompra: String! # LocalDate → ISO string
+    precio: Float!
+}
+
+type EstadoEnvio {
+    id_estado: Int!
+    nombre: String!
+
+}
+
+input EnviosInput{
+    id_cliente : Int!
+    id_estado: Int!
+    numeroGuia: String!
+    direccionEnvio: String!
+    fechaCompra: String! # LocalDate → ISO string
+    precio: Float!
+}
+
